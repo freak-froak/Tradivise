@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Trading Journal Dark Theme */
+    --background: 213 27% 18%;
+    --foreground: 213 31% 91%;
+
+    --card: 213 27% 20%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 213 27% 20%;
+    --popover-foreground: 213 31% 91%;
+
+    --primary: 158 64% 52%;
+    --primary-foreground: 213 27% 18%;
+
+    --secondary: 213 19% 24%;
+    --secondary-foreground: 213 31% 91%;
+
+    --muted: 213 19% 24%;
+    --muted-foreground: 213 13% 65%;
+
+    --accent: 213 19% 24%;
+    --accent-foreground: 213 31% 91%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 213 31% 91%;
+
+    --success: 158 64% 52%;
+    --success-foreground: 213 27% 18%;
+
+    --warning: 48 96% 53%;
+    --warning-foreground: 213 27% 18%;
+
+    --border: 213 19% 24%;
+    --input: 213 19% 24%;
+    --ring: 158 64% 52%;
+
+    --radius: 0.5rem;
+
+    /* Trading specific colors */
+    --profit: 158 64% 52%;
+    --loss: 0 84% 60%;
+    --neutral: 213 13% 65%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(158 64% 42%));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(213 27% 22%));
+    
+    /* Shadows */
+    --shadow-lg: 0 10px 25px -3px hsl(213 27% 10% / 0.3);
+    --shadow-primary: 0 0 20px hsl(var(--primary) / 0.3);
+
+    /* Sidebar colors */
+    --sidebar-background: 213 27% 16%;
+    --sidebar-foreground: 213 31% 91%;
+    --sidebar-primary: 158 64% 52%;
+    --sidebar-primary-foreground: 213 27% 16%;
+    --sidebar-accent: 213 19% 22%;
+    --sidebar-accent-foreground: 213 31% 91%;
+    --sidebar-border: 213 19% 24%;
+    --sidebar-ring: 158 64% 52%;
+  }
+
+  .light {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 158 64% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 158 64% 42%;
+    --success-foreground: 0 0% 100%;
+    --warning: 48 96% 53%;
+    --warning-foreground: 0 0% 100%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 158 64% 42%;
+    --profit: 158 64% 42%;
+    --loss: 0 84.2% 60.2%;
+    --neutral: 215.4 16.3% 46.9%;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 158 64% 42%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 158 64% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
